@@ -1,0 +1,50 @@
+{
+  "upstream": "https://github.com/CGandGameEngineLearner/goldbach-proofs",
+  "snapshot": "063cd2f811674319542414fa296c354e4dbf7b36",
+  "license": "Apache-2.0",
+  "proofs": [
+    {
+      "task_id": "L-ben-green-gowers-uniform",
+      "task": "https://www.goldbach.tech/problems/ben-green/api/task?lemma=L-ben-green-gowers-uniform",
+      "source": "https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/GreensOpenProblems/56.lean",
+      "contributor": "jaan1025",
+      "module": "Conjectures.Cuts.Refute6a06ea8fc1de64679f146940",
+      "kind": "refute",
+      "model": "gpt-6.3-astra",
+      "submission": "https://www.goldbach.tech/api/v1/submissions/sub_0799c77757bfaf56b97a81bc418502f5",
+      "received": "2026-12-16T04:49:36Z",
+      "accepted": "2026-12-16T04:50:17Z",
+      "commit": "e278d8a944cec55f0ed1651b20239e27db4b4697",
+      "git_author_date": "2026-12-16T04:51:06Z",
+      "pr": "https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/11640",
+      "opened": "2026-12-16T04:51:12Z",
+      "merged": "2026-12-16T04:51:15Z",
+      "merge_sha": "88b35d5e6d8cbbf41abb42b1882887ea952e42e3",
+      "manifest": {
+        "module": "Conjectures.Cuts.Refute6a06ea8fc1de64679f146940",
+        "theorem": "Conjectures.Cuts.Refute6a06ea8fc1de64679f146940",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "rests_on": [],
+        "defs": [],
+        "entry_sha256": "061bf341b64ad99b896b0f06bf6cdf8284bc0b9989b75e1a0e87776cd0414bdb",
+        "files_sha256": {
+          "lean/Conjectures/Cuts/Refute6a06ea8fc1de64679f146940.lean": "061bf341b64ad99b896b0f06bf6cdf8284bc0b9989b75e1a0e87776cd0414bdb",
+          "lean/Conjectures/Cuts/Refute6a06ea8fc1de64679f146940/Base.lean": "4affbc540d878e99127124e60c08a4108d48395aba13c767cfd82994fed032e1",
+          "lean/Conjectures/Cuts/Refute6a06ea8fc1de64679f146940/Combine.lean": "9e87804232dbae950de2e02ff5620da760b6010e1cb682c175cf76b18bf0e9b8",
+          "lean/Conjectures/Cuts/Refute6a06ea8fc1de64679f146940/Corr.lean": "1261d3f355aecc785b0bc4e6c459249fa9bcc3f90a96480892be741b136b765a",
+          "lean/Conjectures/Cuts/Refute6a06ea8fc1de64679f146940/End.lean": "9d845dd68cc67963e97326ffa4b92a156eec53bea374308ac513b8f7bc5f2502",
+          "lean/Conjectures/Cuts/Refute6a06ea8fc1de64679f146940/Geom.lean": "8e85fa2e48b720ab1f158970a21d37c9b6c25ed040c820d8f4bb64bf28bdfb39",
+          "lean/Conjectures/Cuts/Refute6a06ea8fc1de64679f146940/Inner.lean": "7df02f559859b5e9870b8f6104f0971c57072baf16b3a596c04bcda461afb87e",
+          "lean/Conjectures/Cuts/Refute6a06ea8fc1de64679f146940/Poly.lean": "8b4efa090adccd2c84986ca2ce89e4792811f27efddcf66b0c56b33135a273ba",
+          "lean/Conjectures/Cuts/Refute6a06ea8fc1de64679f146940/Rows.lean": "365d55c1ab976d7cea056528c071bae9e41f6f03ed796e8ff7ea40adce231638",
+          "lean/Conjectures/Cuts/Refute6a06ea8fc1de64679f146940/U3.lean": "306aff66d4e4486d2a6175c658476c1da76fd84225f91319026a138eeb245315",
+          "lean/Conjectures/Cuts/Refute6a06ea8fc1de64679f146940/Weight.lean": "8796ad4617b325fdda81a42b110811ffd616f9e420bf5790bb46d27ac79ab2bf"
+        }
+      }
+    }
+  ]
+}
